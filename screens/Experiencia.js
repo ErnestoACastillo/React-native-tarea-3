@@ -7,7 +7,7 @@ export default function Experiencia() {
     <View style={{ flex: 1 }}>
       <WebView
         source={{
-          uri: "https://www.youtube.com/watch?v=LKKrnjfH3nQ&list=RDMMLKKrnjfH3nQ&start_radio=1",
+          uri: "https://youtu.be/zvpjc-h0yWA",
         }}
       />
     </View>
